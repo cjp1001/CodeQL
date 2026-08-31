@@ -1,2 +1,1 @@
-# CodeQL
-CodeQL Test
+# CodeQLDemo
